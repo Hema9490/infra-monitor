@@ -1,4 +1,6 @@
 # Infra Monitor - Automated Infrastructure Monitoring & Alerting
+**Live demo (API):** https://infra-monitor-n7p5.onrender.com/api/hosts
+Free Render plan, so the first load can take up to 50 seconds. Run the full stack with Grafana locally using `docker compose up --build`.
 
 A small, production-style monitoring platform written in **Java 17 / Spring Boot**. Lightweight Java agents report CPU, memory, disk and uptime from each server. The server stores metrics in PostgreSQL, runs PING / TCP / HTTP health checks, raises and resolves alerts, notifies Slack or email, and can **automatically restart failed services**. Grafana dashboards are provisioned out of the box.
 
