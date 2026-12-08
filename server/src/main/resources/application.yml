@@ -39,8 +39,7 @@ monitor:
     enabled: ${MONITOR_REMEDIATION_ENABLED:false}
     scripts-dir: ${SCRIPTS_DIR:./scripts}
     cooldown-seconds: 300
-  # Default checks for running the server directly on your machine.
-    checks:
+  checks:
     - name: monitor-api
       type: HTTP
       url: http://localhost:8080/actuator/health
