@@ -40,14 +40,10 @@ monitor:
     scripts-dir: ${SCRIPTS_DIR:./scripts}
     cooldown-seconds: 300
   # Default checks for running the server directly on your machine.
-  checks:
+    checks:
     - name: monitor-api
       type: HTTP
       url: http://localhost:8080/actuator/health
-    - name: database-tcp
-      type: TCP
-      host: localhost
-      port: 5432
-    - name: localhost-ping
-      type: PING
-      host: 127.0.0.1
+    - name: google
+      type: HTTP
+      url: https://www.google.com
